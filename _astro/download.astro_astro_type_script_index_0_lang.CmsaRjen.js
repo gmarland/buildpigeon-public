@@ -1,0 +1,1 @@
+import{t as e}from"./platforms.CqTWyHAJ.js";var t=navigator,n=e(navigator.userAgent,t.userAgentData?.platform);n&&document.querySelector(`[data-platform="${n}"]`)?.classList.add(`mine`);
